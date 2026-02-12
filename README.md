@@ -6,7 +6,8 @@ A full-stack [MERN](https://www.mongodb.com/mern-stack) application for managing
 
 ## About the project
 
-This is a full-stack MERN application that manages the basic information of employees. The app uses an employee database from the MongoDB Atlas database and then display it using a React.
+This is a full-stack MERN application that manages the basic information of employees. The app uses an employee database from the MongoDB Atlas database and then display it using React.
+
 
 ## Tech Stack
 
@@ -36,7 +37,7 @@ ATLAS_URI="mongodb+srv://<username>:<password>@cluster0.6cgz2s1.mongodb.net/?ret
 PORT=5000
 ```
 
-Create an hostname on server enviroment variable in `client/.env` with your hostname on server:
+Create a hostname in the client/.env file with your server hostname:
 ```
 REACT_APP_YOUR_HOSTNAME="http://localhost:5000"
 ```
@@ -69,7 +70,7 @@ Start the Client
 
 ## Features in the project
 
-- The user can **create** the information of a employee, and managing it.
+- The user can **create** employee information, and managing it.
 
 - **Displaying** the information of employees, including the name, position, and level of the employee.
 
